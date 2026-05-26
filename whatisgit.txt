@@ -1,0 +1,12 @@
+Git is used for:
+
+Tracking Changes
+Stores every change made in code or files.
+Version Control
+Maintains different versions of a project.
+Backup and Recovery
+Previous code versions can be restored anytime.
+Project Management
+Helps organize and maintain software projects.
+Error Reduction
+Easy to identify mistakes and revert changes.
